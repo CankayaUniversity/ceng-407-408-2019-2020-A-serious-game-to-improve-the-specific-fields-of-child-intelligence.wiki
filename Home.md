@@ -1,3 +1,8 @@
 # A serious game to improve the specific fields of child intelligence
+## Team Members
+* Ali Kaan Göksu 201511026
+* Kazım Ataol Özüseven 201411049
+* Emre Kasar 201511038
+* Eyüp Taşkın 201511059
 ## Contents of this Wiki Page:
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Project-Work-Plan)
