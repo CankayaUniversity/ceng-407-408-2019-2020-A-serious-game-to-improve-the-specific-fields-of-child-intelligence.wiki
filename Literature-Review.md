@@ -1,4 +1,12 @@
 # Literature Review
+# **Table of Contents**
+* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#abstract)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#introduction)
+* [Serious Game in Education](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#serious-game-in-education)
+* [Children Learning Styles](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#children-learning-styles)
+* [Children and Games](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#children-and-games)
+* [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#conclusion)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review#references)
 ## Abstract
 Nowadays the use of simulations and serious games in learning and assessment is very common. Serious games used for purposes other than mere entertainment. The starting point is the concept of the serious game itself, and what the actually means. Further, serious games allow learners to experience situations that are impossible in the real world for reasons of safety,
 cost, time, etc., but they are also claimed to have positive impacts on the players’ development of a number of
@@ -31,7 +39,7 @@ We live in a digital world. Consumer research firm NPD Group (2009) reported tha
 
 In educational child games, we are aiming for improving child intelligence since every child has their digital device, we are trying to achieve that digital devices are helpful for their mindset. Digital game-based learning has been used to teach, train, and raise students’ awareness. In schools, it is employed as an adjunct to traditional methodologies to teach mathematics (Kuo & Chong 2009), science (Pajares & Graham 1999), engineering (Coller & Scott 2009), history (Watson et al. 2011, Abrams 2009), and languages (Yip & Kwan 2006). Teachers [8]. Digital games are faster than traditional teaching methods because of the internet usability and game experiences of early 21. century children. Furthermore, visual effects are an important issue in the learning phase too, just looking at diagrams and objects is not funny for the children. Game animations make understanding easy and able to develop 3-D thinking ability. Also, children likely to keep their attention while playing games and that improves learning because they are not getting distracted [9]. One way to motivate children is to use creativity and innovation associated with the gamification of learning. Considering the importance and value of computer technologies to gaming culture, reflecting the attractiveness of gaming programs to educational programs will enable the student to participate more effectively in teaching-learning activities. If a game well designed and effectively structured, using gamification activities to support accounting courses is not only a viable alternative but also provides opportunities to elaborate on specific issues. As a result, teachable moments can be triggered by playing games.
 
-
+## Conclusion
 
 ## References
 
