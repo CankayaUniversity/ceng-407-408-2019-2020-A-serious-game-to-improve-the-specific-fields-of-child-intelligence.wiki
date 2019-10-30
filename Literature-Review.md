@@ -1,1 +1,45 @@
 # Literature Review
+## Abstract
+Nowadays the use of simulations and serious games in learning and assessment is very common. Serious games used for purposes other than mere entertainment. The starting point is the concept of the serious game itself, and what the actually means. Further, serious games allow learners to experience situations that are impossible in the real world for reasons of safety,
+cost, time, etc., but they are also claimed to have positive impacts on the players’ development of a number of
+different skills [1]. Although there is much theoretical support for the benefits of digital games in learning and education, there is mixed empirical support. In this report, we searched about how to improve the children's mental capabilities using games.
+
+## Introduction
+
+Serious games are becoming popular. As technology develops we come across with many solutions to our problems. Serious games are there to create an entertaining environment for children's
+education. The term itself nowadays recognizable by everybody but there is no current solid definition of the concept.
+The problem with the education system is that it is not always fun and it shouldn’t, but this contradiction creates a dull environment for those who need the most, children. Lack of attention they gave to education makes the concept not efficient and loses its purpose. We believe entertainment is a solution to this problem. In the 90s the term “Edutainment” created by a blending technique using terms “education” and “entertainment”. In general, edutainment refers to any kind of education that also entertains even though it is usually associated with video games with educational aims [2]. The primary target group was preschool- and young children, with a focus on reading, mathematics, and science [3]. It was the first attempt to bring entertainment to education.
+Serious games participate in many areas because we can apply them to various problems and challenges.
+Not only education, but we can also use serious games in; healthcare which can be applied as rehabilitation, a consultancy which can develop children for their business future by teaching them social and logistic dynamics.
+
+## Children Learning Styles
+Learning new concepts can be boring for children nowadays. To achieve this goal we have to make learning fun for children. If the students are not interested in the material presented, they will not learn it [10].
+
+To reach the ultimate goal of child learning, it is important to use a combination of teaching methods and keep up the interest of a child. For that purpose, child games and e-learning methods are a magnificently cheap and efficient way to do it [11]. Every child has different characteristics while studying. Some students participate in class and others are quiet. An active child usually likes to participate in lectures, like answering the question, lead the other friends in the study group, etc. The quiet child usually tends to listen to the teacher in class and shy to participate in class.
+
+![](https://user-images.githubusercontent.com/47613498/67881297-4d574b00-fb51-11e9-8e67-6da021d12ecb.png)
+
+Learning style is sometimes defined as the characteristic cognitive, affective, social, and physiological behaviors that serve as a relatively stable indicator of how learners perceive, interact with, and respond to the learning environment [11]. There are three types of learning styles that usually known widely. That is: auditory, visual and kinesthetic. Those types of learning styles are classified based on how the learner best in learning something. Visual learners learn best when they see something, auditory learners prefer to process information through listening or auditory related areas and kinesthetic learners prefer to learn through activities that require physical involvement [12]. Visual learners need to see the teacher's body language and facial expression to fully understand the content of a lesson. Auditory learners learn best through verbal lectures, discussions, talking things through and listening to what others have to say. Kinesthetic learners learn through, moving, doing and touching [13].
+
+Towards this informations, we can make sure about serious games for children can reach all learner types including kinesthetic, auditory and visual by using visual effects, characteristics sounds and touching keyboard, mouse or screen.
+
+## Children and Games
+We live in a digital world. Consumer research firm NPD Group (2009) reported that households with children aged 4 to 14 owned an average of 11 electronic devices [1]. In this digital world, it is significant to use technology efficiently for a purpose. Digital games can be a good case for that purpose.
+
+In educational child games, we are aiming for improving child intelligence since every child has their digital device, we are trying to achieve that digital devices are helpful for their mindset. Digital game-based learning has been used to teach, train, and raise students’ awareness. In schools, it is employed as an adjunct to traditional methodologies to teach mathematics (Kuo & Chong 2009), science (Pajares & Graham 1999), engineering (Coller & Scott 2009), history (Watson et al. 2011, Abrams 2009), and languages (Yip & Kwan 2006). Teachers [2]. Digital games are faster than traditional teaching methods because of the internet usability and game experiences of early 21. century children. Furthermore, visual effects are an important issue in the learning phase too, just looking at diagrams and objects is not funny for the children. Game animations make understanding easy and able to develop 3-D thinking ability. Also, children likely to keep their attention while playing games and that improves learning because they are not getting distracted [3]. One way to motivate children is to use creativity and innovation associated with the gamification of learning. Considering the importance and value of computer technologies to gaming culture, reflecting the attractiveness of gaming programs to educational programs will enable the student to participate more effectively in teaching-learning activities. If a game well designed and effectively structured, using gamification activities to support accounting courses is not only a viable alternative but also provides opportunities to elaborate on specific issues. As a result, teachable moments can be triggered by playing games.
+
+
+
+## References
+[1] Serious Games - An Overview, Tarja Susi, Mikael Johannesson, Per Backlund, February 2007
+
+[10]	A. P. Gilakjani and S. M.A., "The Effect of Visual, Auditory, and Kinaesthetic Learning Styles on Language Teaching," in 2011 International Conference on Social Science and Humanity, Singaporeinter, 2011. 
+
+[11]	A. P. Gilakjani, "Visual, Auditory, Kinaesthetic Learning Styles and Their Impacts on English Language Teaching," Journal of Studies in Education, vol. 2,2012.
+
+[12]	L. Leopold, "Prewriting Tasks for Auditory, Visual, and Kinesthetic Learners," TESL Canada Journal, vol. 29,2012.
+
+[13]	LDPride. (2014, August 2014). What are learning styles? Available: http://www.ldpride.net/learningstyles.MI.htm#Learning%20Styles%20Explained
+
+
+
