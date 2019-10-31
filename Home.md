@@ -6,3 +6,4 @@
 * Eyüp Taşkın 201511059
 ## Contents of this Wiki Page:
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Project-Work-Plan)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Literature-Review)
