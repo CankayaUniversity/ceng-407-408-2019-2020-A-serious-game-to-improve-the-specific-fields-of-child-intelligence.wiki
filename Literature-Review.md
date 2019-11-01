@@ -29,6 +29,8 @@ We aim to create a series of serious games and collect them on one platform to i
 ## Serious Game in Education
 This part focuses on the domain of serious games. A serious game is a game designed for a primary purpose other than pure entertainment [2]. There are related and sometimes overlapping domains, such as e-learning, edutainment, game-based learning, and digital game-based learning. E-learning is a rather general concept that refers to computer-enhanced learning, computer-based learning, interactive technology, and commonly, distance learning. In general, edutainment refers to any kind of education that also entertains even though it is usually associated with video games with educational aims[1]. The target ages are ranged between 7-11 years of a child. In general terms, serious games are associated with ‘games for purposes other than entertainment. Serious games encompass the same goals as edutainment, but extend far beyond teaching facts and rote memorization, and instead include all aspects of education – teaching, training, and informing – and at all ages. Serious games usually refer to games used for training, advertising, simulation or education that are designed to run on personal computers or video game consoles or mobile phones[1]. The user is given tasks and missions that they can only solve with the knowledge that they will gradually discover during the game. The theoretical aspects of the game are always taught in small quantities at the right time to be able to solve the next task and thus test the theoretical approaches in practice[2].
 
+![](https://user-images.githubusercontent.com/47613498/68043114-9b9d5300-fce5-11e9-9eac-ad4632bfd2a3.png)
+
 ## Children Learning Styles
 Learning new concepts can be boring for children nowadays. To achieve this goal we have to make learning fun for children. If the students are not interested in the material presented, they will not learn it [3].
 
@@ -89,3 +91,5 @@ The concept of “serious games” have a vision that education can contain ente
 [11]  Digital Game-based learning (DGBL) model and development methodology for teaching history, Nor Azan Mat Zin, Azizah Jaafar, Seng Yue Wong, February 2009
 
 [12] Games-based Learning; a serious business application, Kevin Corti, February 2006
+
+[13] Why so serious? On the Relation of Serious Games and Learning, Johannes Breuer, Gary Bente, 2010
