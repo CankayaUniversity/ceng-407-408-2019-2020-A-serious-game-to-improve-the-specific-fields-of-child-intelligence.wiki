@@ -54,3 +54,75 @@ There are no external requirements for the software interface.
 ### 3.1.4 Communications interfaces
 There are no external requirements for communication interfaces.
 ## 3.2 Functional Requirements
+### 3.2.1 Main Menu Interface Use Case
+
+**<u> Use Case: </u>**
+* Select Game Mode                                         
+* Login / Register
+* Settings Menu
+* Gameplay
+**<u> Diagram: </u>**
+![Main Menu](https://user-images.githubusercontent.com/47613498/69435732-2a374a00-0d51-11ea-8407-01e20e93ff29.png)
+
+                                      Figure 1.Main Menu Interface Use Case Diagram
+
+**<u> Brief Description: </u>**
+
+The use case diagram of the main menu is shown in Figure 1. Player can use the “Select Game Mode”, “Settings Menu”, “Login”, “Register” functions in the main menu. As a player opens the game, he/she will encounter with the main menu. If the player is not registered already the player has to register first. If the player has an existing account, the player should login to access the game. After accessed to the game player can use select game mode function to select a preferred game mode to play. Game settings can be changed by using the “Settings Menu” button.
+
+**<u> Initial Step by Step Description: </u>**
+1. The player must start the system with login. If the player is not registered already, the player must be register for access to the game.
+2. If the player selects select game mode button player can select which game mode he/she wants to play.
+3. If the player selects the settings menu button player is directed to settings menu.
+
+### 3.2.2 Settings Menu Use Case
+
+**<u> Use Case: </u>**
+* Audio Settings
+* Adjust master volume
+* Adjust music volume
+* Language Selection
+* Apply Changed Settings
+* Discard Changed Settings
+
+**<u> Diagram: </u>**
+![Settings Menu](https://user-images.githubusercontent.com/47613498/69435745-34f1df00-0d51-11ea-9841-cf42935fcfab.png)
+
+                                       Figure 2.Settings Menu Use Case Diagram
+
+**<u> Brief Description: </u>**
+
+The use case diagram of the settings screen is shown in Figure 2. The player can change the “Audio Settings”, “Language Selection”, "Apply changed settings", "Discard changed settings" in various tabs respectively. In audio settings, tab users are permitted to change various volume settings. “Adjust master volume” function applied for changing the overall volume level of the game by moving along the volume slider. “Adjust music volume” function used for changing the background music of the game by moving along the volume slider. The player can change the language of the game by the "Language Selection" tab. The user can apply the changes by using the "Apply changed settings" tab or the player can discard the changes by using the "Discard changed settings" tab.
+
+**<u> Initial Step by Step Description: </u>**
+1. If the player selects audio settings button player can adjust master volume and adjust the music volume.
+2. If the player selects the language selection button, the player can choose one of the existing language.
+3. If the player selects apply changed settings button, all changes are saved.
+4. If the player selects the discard changed settings button, all changes are discards.
+
+### 3.2.3 In-Game Features Use Case
+
+**<u> Use Case: </u>**
+* Interact with Objects
+* Interact with Game Engine
+* Pause Game
+
+**<u> Diagram: </u>**
+
+![In-game](https://user-images.githubusercontent.com/47613498/69435764-3f13dd80-0d51-11ea-94c5-b31e96b82a64.png) 
+
+                                         Figure 3.In-game Features Use Case Diagram
+
+**<u> Brief Description: </u>**
+
+Figure 3 is in-game features use case diagram. In this diagram, when player select game mode to play, he/she interact with objects and game engine. When the player plays the game, he/she can pause at any time. If the player pauses the game, the game is stopped, and the pause game menu is displayed. Pause game menu includes resume the game, open settings menu and return to main menu functions.
+
+**<u> Initial Step by Step Description: </u>**
+1.	When the player playing the game, he/she interact with game objects and game engine.
+2.	If the player selects the pause game button pause game menu is shown up. <br>
+  a. 	If player select resume the game function on pause game menu, the game resume from where it is left. <br>
+  b.	If the player selects an open settings menu on the pause game menu, the player is directed to the settings menu. <br>
+  c.	If the player selects return to the main menu on the pause game menu, the player leaves the current game and directed to the main menu.
+
+
+
