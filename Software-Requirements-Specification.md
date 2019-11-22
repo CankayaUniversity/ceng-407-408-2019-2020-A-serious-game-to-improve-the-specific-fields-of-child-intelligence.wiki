@@ -12,6 +12,17 @@ Using serious games, we are not only making education entertaining, but we also 
 Three planned actor is children. There will be an NPC(Non-Played Character) as a mascot to make users feel familiar with the game. It is there for teaching rules of games, explaining interfaces, objects, and creating a basic yet friendly relationship. Our game will contain four games that address different types of concepts using different types of learning methods. Obtained scores will be collected as data and create solutions for detected problems. Parents or users themselves will be informed due to collect data, which specifies outcomes like positive, reliability, proclivity, etc. Users can sign in to the game using the chosen nickname, email address, and password. 
 
 ## 1.3 Glossary
+Player: A person who plays the game.
+
+Unity3D: Cross-platform game engine developed by Unity Technologies.
+
+Serious Game: A game designed for a primary purpose other than pure entertainment. 
+
+NPC(Non-player Character): Characters in the game who cannot be controlled by the player.
+
+Standalone application: Applications that are able to operate independently of other hardware or software.
+
+Game Engine:  A software-development environment designed for developers to build video games.
 
 ## 1.4 Overview of the Document
 The second part of this document describes the functionalities of "Game Tree." It contains an informal requirements description. For technical requirement specification, there is a Requirement Specification chapter.
@@ -32,7 +43,7 @@ During the development process, we have planned to use Scrum, which is an agile 
 * Building quality products is possible at the scheduled time.
 * Planning phase is more flexible to ensure avoiding any clash.
 
-                                             Table 1. Scrum Table
+      Table 1. Scrum Table
 ![Sprint Table](https://user-images.githubusercontent.com/47613498/69412008-22f74880-0d1f-11ea-8b76-edab0d57b3b3.png)
 
 
@@ -123,6 +134,22 @@ Figure 3 is in-game features use case diagram. In this diagram, when player sele
   a. 	If player select resume the game function on pause game menu, the game resume from where it is left. <br>
   b.	If the player selects an open settings menu on the pause game menu, the player is directed to the settings menu. <br>
   c.	If the player selects return to the main menu on the pause game menu, the player leaves the current game and directed to the main menu.
+## 3.3 Performance Requirement
+The application created by using the Unity game engine. The versions of the Unity game engine 2019 are supported. Higher versions must be supported by the application too. The operating system must be based on later versions of the android.
+## 3.4 Software System attributes
+### 3.4.1 Portability
+The project does not require any additional technological devices rather than smartphones or tablets. That improves the portability of the project. The project developed using Unity 3D. The Unity 3D works on various platforms. Therefore, it provides advantages for portability to various platforms.
+### 3.4.2 Performance
+Games can not be playable unless the player logins correctly.
+### 3.4.3 Usability
+The project does not include complex hardware components. Thus, the installation and configuration of the project is fundamental as long as the required system requirements (mentioned in the documentation) are satisfied.
+### 3.4.4 Maintainability
+New features, add-ons, and improvements made for the system with developing the technology. For this purpose, object-oriented programming will be applied to make modifications, reduce maintenance costs and make improvements.
+### 3.4.5 Safety Requirement
+Since the project is developed for kindergarten children, it contains some requirements. These requirements for the player are: Should not play the game more than the recommended time. Must be at least four years old.
+## References
+[1] 	"Unity Real-Time Development Platform," Unity Technologies, [Online]. Available: 
+https://unity3d.com/unity/system-requirements. [Accessed 22 November 2019].
 
-
+[2] 	"IEEE Recommended Practice for Software Requirements Specifications," IEEE Computer Society, 1998. 
 
