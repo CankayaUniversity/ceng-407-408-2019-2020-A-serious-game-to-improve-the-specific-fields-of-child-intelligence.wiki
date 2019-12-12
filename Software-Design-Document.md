@@ -1,1 +1,126 @@
 # Software Design Document
+# 1. INTRODUCTION
+## 1.1 Purpose
+The purpose of this Software Design Document (SDD) is to detail the architectural and system design of the project titled as “Mind Garden”. The scope of this project is the improve the child intelligence and make entertainment a part of it. The concept of serious games allows using games for a primary purpose other than pure entertainment [1]. Mind Garden is a  serious game which are running on mobile devices.
+
+The target audience of this project is kids on primary education. This game will create an opportunity to learn and practice on the different intelligence development techniques. Mind Garden aims to combine this process with entertainment.
+
+In order to provide a better understanding, this SDD includes various diagrams such as UML class diagram, activity diagram, and use case realization diagram.
+## 1.2 Scope
+This document contains a complete description of the design of Mind Garden. To develop this game, detailed research is conducted about the kid's intelligence development techniques and appropriate approach to games for kids.
+
+For developing this game Unity Game Engine will be used. Procedures for creating the two-dimensional environment, programming and designing will be performed on Unity Game Engine. For designing of scenes, sprites and tilemaps in Unity will be used. As a programming language, C# will be used and as an IDE we will be working on Visual Studio.
+
+For designing part various assets from the Unity Asset Store and sources will be used. Blender will be used for designing 2D models.
+
+Players will be faced with different game modes. All of these games will be challenging the player in different areas. These games will be more difficult in the progress of the game for the observe how player's skills, reactions, and approaches change during play this game.
+
+## 1.3 Glossary
+
+## 1.4 Overview of Document
+The second part of this document describes the Architectural Design of the project. Also, it contains a UML class diagram of system and architecture design of the game which describes actors, exceptions, basic sequences, priorities and postconditions. Finally, this section contains an activity diagram of the project.
+
+The third section is the Use Case Realization. In this section, a block diagram of the system is displayed and explained.
+ 
+The final section is related to the Environment. In this section, sample footage from pre-alpha is given and the game is described.
+
+# 2.ARCHITECTURE DESIGN
+## 2.1 Simulation Design Approach 
+
+### 2.1.1 Class Diagram
+
+## 2.2 Architecture Design of Application
+
+### 2.2.1 Main Menu
+
+**Summary:** This system is used by the player. Players can choose a game mode, can go to the options menu, choose to clothe mascot with arcane dust(the currency of the game) and exit from the game.
+
+**Actor:** Player
+
+**Precondition:** The player must have initial information.
+
+**Basic Sequence:**
+1.     The player must indicate that he/she is suitable for the application.
+2.     The player must have initial information.
+3.     The player can choose the routine game mode to play.
+4.     Player can choose challenge game mode to play.
+5.     Player can go to the options menu.
+6.     The player can clothe the mascot with arcane dust(currency of the game).
+7.     Player can exit from the application.
+
+**Exception:** None.
+
+**Post Conditions:** None 
+
+**Priority:** High
+### 2.2.2 Options Menu 
+**Summary:** Player can adjust audio settings of the game and change language.
+
+**Actor:** Player
+
+**Precondition:** Player must have initial information.
+
+**Basic Sequence:**
+1.     The player can adjust the music volume.
+2.     The player can adjust the master volume.
+3.     The player can change language from a list.
+4.     The player can apply changes.
+5.     The player can discard changes.
+
+**Exception:** None
+
+**Post Conditions:**  Any applied changes are saved. To change the language player must restart the application.
+
+**Priority:** Medium
+
+### 2.2.3 Routine Mode
+
+**Summary:** Player will play series of games. Players must play in routine mode one time in a day. Player can get to next game after current game finishes. The player can pause the game by opening options menu. The player can exit from application but it will give a warning.
+
+
+**Actor:**  Player
+
+**Precondition:** Player must interact with this button for the first time in a day.
+
+**Basic Sequence:**
+1.     Players can interact with game objects.
+2.     The player can get to next game after current game finishes.
+3.     The player can pause the game.
+4.     The player can adjust master volume through the options menu.
+5.     The player can adjust music volume through the options menu.
+6.     The player can exit from the application.
+
+**Exception:** Potential bugs in games and scene transition.
+
+
+**Post Conditions:** After finishing routine mode players cannot access routine game mode again.
+
+
+**Priority:** High
+
+### 2.2.4 Challenge Mode
+
+**Summary:** The actor is player. Player can choose any game to play to improve routine game mode.  Player can pause the game by opening the options menu. Player can exit from application.
+
+**Actor:** Player
+
+**Precondition:** Player must have initial information.
+
+**Basic Sequence:**
+1.     Players can interact with game objects.
+2.     Player can pause the game.
+3.     The player can adjust master volume through the options menu.
+4.     The player can adjust music volume through the options menu.
+5.     Player can exit from application.
+
+**Exception:** Potential bugs.
+
+**Post Conditions:** None
+
+**Priority:** Medium
+
+# 3.USE CASE REALIZATIONS
+
+# References
+
+[1]D. Djaouti, J. Alvarez and J.-P. Jessel, "Classifying Serious Games: the G/P/S model," Handbook of Research on Improving Learning and Motivation through Educational Games: Multidisciplinary Approaches, 2011.
