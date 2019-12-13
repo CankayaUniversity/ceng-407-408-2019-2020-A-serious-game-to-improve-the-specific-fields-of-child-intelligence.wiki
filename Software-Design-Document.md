@@ -37,6 +37,17 @@ The final section is related to the Environment. In this section, sample footage
 
 # 2.ARCHITECTURE DESIGN
 ## 2.1 Simulation Design Approach 
+During the development process, we have planned to use Scrum, which is an agile software development methodology. Our game contains sub-games that are fast-moving development projects. Scrum is efficient for creating fast-moving development projects. Also, observing individual effort is easy. This feature enables us to determine problems like distribution of tasks, possible discord in compliance. Scrum divides main work into sprints, which mean tasks that have a period to finish. Every sprint includes its planning, building, testing, and reviewing. Every sprint belongs to a different game. There are three main roles in the scrum, which are product owner, scrum master, and development team. The product owner builds a list of requirements for the product. Scrum Master is responsible for managing the development team and process. The development team includes developer members who work on the product, according to sprints. The development team should have a meeting every day to give information about finished, ongoing, and uninitiated features which planned in sprints. With scrum we can:
+* Manage events in case of any problems in the planned events.
+* Meetings ensure constant feedback about product to create awareness about the current position
+* Building quality products is possible at the scheduled time.
+* Planning phase is more flexible to ensure avoiding any clash.
+
+![Scrum](https://user-images.githubusercontent.com/47613498/69412008-22f74880-0d1f-11ea-8b76-edab0d57b3b3.png)
+                             
+                                        Figure 1.Scrum Board
+
+Scrum Board includes four sprints. In every sprint, we have a set of tasks. We have four states for our tasks and we declare 3 week time period for each sprint. “Uninitiated” means that the state does not have any progress. “Ongoing” means that the state has a process but not finished. “Finished” means that the state is complete and ready for testing. “Pitfall” means that the state has problems, and the current task manager cannot deal with it.
 
 ### 2.1.1 Class Diagram
 
@@ -134,14 +145,14 @@ The final section is related to the Environment. In this section, sample footage
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47613498/70788470-07251680-1da2-11ea-9e40-90cccba764be.jpg)
 
-                                            Figure 1.Activity Diagram
+                                            Figure 2.Activity Diagram
 # 3.USE CASE REALIZATIONS
 **Mind Garden Project**
 
 
 ![Use Case Realizations](https://user-images.githubusercontent.com/47613498/70789719-9b907880-1da4-11ea-822c-96c44f9faa62.png)
 
-                                            Figure 2.Use Case Realizations
+                                            Figure 3.Use Case Realizations
 
 # References
 
