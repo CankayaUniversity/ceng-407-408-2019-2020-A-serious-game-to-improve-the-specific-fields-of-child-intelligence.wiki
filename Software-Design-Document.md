@@ -66,6 +66,9 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 
 ### 2.1.1 Class Diagram
 
+![UML Class Diagram](https://user-images.githubusercontent.com/47613498/70812014-d52ea700-1dd7-11ea-9268-60747e39ffbf.png)
+
+                                      Figure 2.UML Class Diagram
 ## 2.2 Architecture Design of Application
 
 ### 2.2.1 Main Menu
@@ -160,18 +163,18 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 
 ![Activity Diagram](https://user-images.githubusercontent.com/47613498/70788470-07251680-1da2-11ea-9e40-90cccba764be.jpg)
 
-                                            Figure 2.Activity Diagram
+                                            Figure 3.Activity Diagram
 # 3.USE CASE REALIZATIONS
 **Mind Garden Project**
 
 
 ![Use Case Realizations](https://user-images.githubusercontent.com/47613498/70789719-9b907880-1da4-11ea-822c-96c44f9faa62.png)
 
-                                            Figure 3.Use Case Realizations
+                                            Figure 4.Use Case Realizations
 
-## 3.1 Brief Description of Figure 3
+## 3.1 Brief Description of Figure 4
 
-Components of the Mind Garden Project are shown in Figure 5. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their sub-systems.
+Components of the Mind Garden Project are shown in Figure 4. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their sub-systems.
 
 ### 3.1.1 GUI Design
 
