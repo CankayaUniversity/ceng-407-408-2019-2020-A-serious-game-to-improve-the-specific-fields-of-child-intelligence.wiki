@@ -13,8 +13,7 @@
     - [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#23-activity-diagram)
    - [3.USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#3use-case-realizations)
      - [3.1 Brief Description of Figure 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/_edit#31-brief-description-of-figure-3)
-   - [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-
-fields-of-child-intelligence/wiki/Software-Design-Document#references)
+   - [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#references)
 # 1. INTRODUCTION
 ## 1.1 Purpose
 The purpose of this Software Design Document (SDD) is to detail the architectural and system design of the project titled as “Mind Garden”. The scope of this project is the improve the child intelligence and make entertainment a part of it. The concept of serious games allows using games for a primary purpose other than pure entertainment [1]. Mind Garden is a  serious game which are running on mobile devices.
