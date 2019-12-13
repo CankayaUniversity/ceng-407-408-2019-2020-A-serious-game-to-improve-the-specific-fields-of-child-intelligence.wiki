@@ -13,6 +13,8 @@
     - [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#23-activity-diagram)
    - [3.USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#3use-case-realizations)
      - [3.1 Brief Description of Figure 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/#31-brief-description-of-figure-3)
+   - [4.ENVIRONMENT](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/#4-environment)
+     - [4.1 Modelling Environmental](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/#41-modelling-environment)
    - [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#references)
 # 1. INTRODUCTION
 ## 1.1 Purpose
@@ -187,7 +189,12 @@ Environment Design is responsible for managing the environment in which the user
 ### 3.1.3 Sound Design
 
 The sound design module provides to avoid boring game time for the player. This sub-system includes Master Sound and Music Sound.
+# 4. ENVIRONMENT
+## 4.1 Modelling Environment
+The Environment of the project will be developed using Unity3D and its tools. Additionally, the project will include some free assets from Unity’s Asset Store to develop the game quicker. To avoid boringness, the environment of the game will construct as much interactive as for children. For that purpose, the environmental design of the game should not contain violence and adult content. It must contain objects such that introduce kindergarten students to their surroundings like introducing to animals, fruits, and objects [2]. Furthermore, a mascot figure will be used as a guide liner for the player. That allows the game easy to understand.
 
 # References
 
 [1]D. Djaouti, J. Alvarez and J.-P. Jessel, "Classifying Serious Games: the G/P/S model," Handbook of Research on Improving Learning and Motivation through Educational Games: Multidisciplinary Approaches, 2011.
+
+[2] Eridani, D. (2014). The Development of 3D Educational Game. Semarang: International Conference on Information Technology, Computer and Electrical Engineering (ICITACEE).
