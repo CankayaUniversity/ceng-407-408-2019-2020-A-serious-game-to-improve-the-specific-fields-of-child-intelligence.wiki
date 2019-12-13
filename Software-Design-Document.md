@@ -1,4 +1,20 @@
 # Software Design Document
+
+# Table of Contents
+ - [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#1-introduction)
+   - [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#11-purpose)
+   - [1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#12-scope)
+   - [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#13-glossary)
+   - [1.4 Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#14-overview-of-document)
+
+  - [2.ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#2architecture-design)
+    - [2.1 Simulation Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#21-simulation-design-approach)
+    - [2.2 Architecture Design of Application](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#22-architecture-design-of-application)
+    - [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#23-activity-diagram)
+   - [3.USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#3use-case-realizations)
+     - [3.1 Brief Description of Figure 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/_edit#31-brief-description-of-figure-3)
+   - [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-
+fields-of-child-intelligence/wiki/Software-Design-Document#references)
 # 1. INTRODUCTION
 ## 1.1 Purpose
 The purpose of this Software Design Document (SDD) is to detail the architectural and system design of the project titled as “Mind Garden”. The scope of this project is the improve the child intelligence and make entertainment a part of it. The concept of serious games allows using games for a primary purpose other than pure entertainment [1]. Mind Garden is a  serious game which are running on mobile devices.
@@ -153,6 +169,22 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 ![Use Case Realizations](https://user-images.githubusercontent.com/47613498/70789719-9b907880-1da4-11ea-822c-96c44f9faa62.png)
 
                                             Figure 3.Use Case Realizations
+
+## 3.1 Brief Description of Figure 3
+
+Components of the Mind Garden Project are shown in Figure 5. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their sub-systems.
+
+### 3.1.1 GUI Design
+
+GUI design is responsible for interaction between the actors and the system. There are four sub-systems in this design which are Main Menu, Settings, Pause Menu and, Game Mode Selection. The Main menu is a start page. Settings include options for the game, you can change and show the settings. Pause Menu showed up when you pause the game. Game Mode Selection provide to choose game mode Challenge or Routine.
+
+### 3.1.2 Environment Design
+
+Environment Design is responsible for managing the environment in which the user interacts with objects. The NPC (mascot) motivates the player. The tilemaps and, sprites work on environment design.
+
+### 3.1.3 Sound Design
+
+The sound design module provides to avoid boring game time for the player. This sub-system includes Master Sound and Music Sound.
 
 # References
 
