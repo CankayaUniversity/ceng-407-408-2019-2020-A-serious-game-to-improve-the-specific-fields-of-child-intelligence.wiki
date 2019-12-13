@@ -17,6 +17,17 @@ Players will be faced with different game modes. All of these games will be chal
 
 ## 1.3 Glossary
 
+| Term | Definition |
+| --- | --- |
+| **Serious Games** | A game designed for a primary purpose other than pure entertainment [1]. |
+| **UML Diagram** | A diagram based on Unified Modelling Language. |
+| **Mobile Device** | A portable computing devices such as a smartphone or tablet computer. |
+| **SDD** | Software Design Document |
+| **Unity** | Cross-platform game engine developed by Unity Technologies. |
+| **Sprite** | 2D Graphic objects. |
+| **Tilemap** | A system that stores and handles Tile Assets for creating 2D levels.  |
+| **Footage** | A raw, unedited material which obtained from a video or a game. |
+
 ## 1.4 Overview of Document
 The second part of this document describes the Architectural Design of the project. Also, it contains a UML class diagram of system and architecture design of the game which describes actors, exceptions, basic sequences, priorities and postconditions. Finally, this section contains an activity diagram of the project.
 
@@ -43,10 +54,10 @@ The final section is related to the Environment. In this section, sample footage
 1.     The player must indicate that he/she is suitable for the application.
 2.     The player must have initial information.
 3.     The player can choose the routine game mode to play.
-4.     Player can choose challenge game mode to play.
-5.     Player can go to the options menu.
+4.     The player can choose challenge game mode to play.
+5.     The player can go to the options menu.
 6.     The player can clothe the mascot with arcane dust(currency of the game).
-7.     Player can exit from the application.
+7.     The player can exit from the application.
 
 **Exception:** None.
 
@@ -75,7 +86,7 @@ The final section is related to the Environment. In this section, sample footage
 
 ### 2.2.3 Routine Mode
 
-**Summary:** Player will play series of games. Players must play in routine mode one time in a day. Player can get to next game after current game finishes. The player can pause the game by opening options menu. The player can exit from application but it will give a warning.
+**Summary:** Player will play series of games. Players must play in routine mode one time in a day. The player can get to next game after current game finishes. The player can pause the game by opening options menu. The player can exit from application but it will give a warning.
 
 
 **Actor:**  Player
@@ -83,7 +94,7 @@ The final section is related to the Environment. In this section, sample footage
 **Precondition:** Player must interact with this button for the first time in a day.
 
 **Basic Sequence:**
-1.     Players can interact with game objects.
+1.     The player can interact with game objects.
 2.     The player can get to next game after current game finishes.
 3.     The player can pause the game.
 4.     The player can adjust master volume through the options menu.
@@ -100,18 +111,18 @@ The final section is related to the Environment. In this section, sample footage
 
 ### 2.2.4 Challenge Mode
 
-**Summary:** The actor is player. Player can choose any game to play to improve routine game mode.  Player can pause the game by opening the options menu. Player can exit from application.
+**Summary:** The actor is player. The player can choose any game to play to improve routine game mode.  The player can pause the game by opening the options menu. The player can exit from the application.
 
 **Actor:** Player
 
 **Precondition:** Player must have initial information.
 
 **Basic Sequence:**
-1.     Players can interact with game objects.
-2.     Player can pause the game.
+1.     The player can interact with game objects.
+2.     The player can pause the game.
 3.     The player can adjust master volume through the options menu.
 4.     The player can adjust music volume through the options menu.
-5.     Player can exit from application.
+5.     The player can exit from the application.
 
 **Exception:** Potential bugs.
 
@@ -119,7 +130,18 @@ The final section is related to the Environment. In this section, sample footage
 
 **Priority:** Medium
 
+## 2.3 Activity Diagram
+
+![Activity Diagram](https://user-images.githubusercontent.com/47613498/70788470-07251680-1da2-11ea-9e40-90cccba764be.jpg)
+
+                                            Figure 1.Activity Diagram
 # 3.USE CASE REALIZATIONS
+**Mind Garden Project**
+
+
+![Use Case Realizations](https://user-images.githubusercontent.com/47613498/70789719-9b907880-1da4-11ea-822c-96c44f9faa62.png)
+
+                                            Figure 2.Use Case Realizations
 
 # References
 
