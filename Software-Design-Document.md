@@ -12,7 +12,7 @@
     - [2.2 Architecture Design of Application](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#22-architecture-design-of-application)
     - [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#23-activity-diagram)
    - [3.USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#3use-case-realizations)
-     - [3.1 Brief Description of Figure 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/_edit#31-brief-description-of-figure-3)
+     - [3.1 Brief Description of Figure 3](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document/#31-brief-description-of-figure-3)
    - [References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document#references)
 # 1. INTRODUCTION
 ## 1.1 Purpose
