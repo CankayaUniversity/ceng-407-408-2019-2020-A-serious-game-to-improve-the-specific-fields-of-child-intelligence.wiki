@@ -68,7 +68,7 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 
 ### 2.1.1 Class Diagram
 
-![UML Class Diagram](https://user-images.githubusercontent.com/47613498/70812014-d52ea700-1dd7-11ea-9268-60747e39ffbf.png)
+![UML Class Diagram](https://user-images.githubusercontent.com/47613498/71365093-0dd83880-25af-11ea-9052-d9776036347c.png)
 
                                       Figure 2.UML Class Diagram
 ## 2.2 Architecture Design of Application
