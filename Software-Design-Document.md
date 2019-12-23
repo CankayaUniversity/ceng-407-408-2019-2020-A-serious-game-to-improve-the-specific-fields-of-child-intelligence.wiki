@@ -170,7 +170,7 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 **Mind Garden Project**
 
 
-![Use Case Realizations](https://user-images.githubusercontent.com/47613498/70789719-9b907880-1da4-11ea-822c-96c44f9faa62.png)
+![Use Case Realizations](https://user-images.githubusercontent.com/48593949/71372998-d37a9580-25c6-11ea-8909-589f79fc398f.png)
 
                                             Figure 4.Use Case Realizations
 
