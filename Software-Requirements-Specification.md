@@ -9,8 +9,7 @@ The purpose of this document is to describe the serious game called "Mind Garden
 Within the formal education, for most people, being a student is not entertaining. Entertainment is not an aspect of education, but it can be useful to employ in educational settings. Education is a significant and essential part of our lives. It is preparing for our future, choosing our proficiency. This problem could destroy an outstanding amount of potential for lots of people. This problem creates an unhappy environment in working places and decreases the quality and productivity of life and working spaces.
 
 
-Using serious games, we are not only making education entertaining, but we also accustom students for licensed education by understanding which learning the student prone. So it is an excellent way to boost the mental skills of children. Creating one serious game to address children's attention is nearly impossible, so in our game, we are creating a game platform that contains different types of serious games. So, the purpose of "Mind Garden" is preparing children for education in every way possible. We shall design and create games that must be verified by a pedagogue. These games will dedicate what is the best learning style of our users, improve their other learning styles, boost their mental skills, and prepare them for education. It will be a standalone application. The innovative side of our application is that it is endless. Game developers could always come up with more types and more designs of serious games that could be implemented on our platform. The ability to add more types and more designs of serious games could increase relevancy to our application and address more users and developers. So it is a never stopping platform.
-The planned actor is a player. There will be an NPC (Non-Played Character) as a mascot to make users feel familiar with the game. It is there for teaching rules of games, explaining interfaces, objects, and creating a primary yet friendly relationship. Our game will contain four games that address different types of concepts using different types of learning methods. Obtained scores will be collected as data and create solutions for detected problems. Parents or users themselves will be informed due to collect data, which specifies outcomes like positive, reliability, and proclivity. Users can sign in to the game using the chosen nickname, email address, and password.
+Using serious games, we are not only making education entertaining, but we also accustom students for licensed education by understanding which learning the student prone. So it is an excellent way to boost the mental skills of children. Creating one serious game to address children's attention is nearly impossible, so in our game, we are creating a game platform that contains different types of serious games. So, the purpose of "Mind Garden" is preparing children for education in every way possible. These games will dedicate what is the best learning style of our users, improve their other learning styles, boost their mental skills, and prepare them for education. It will be a standalone application. The innovative side of our application is that it is endless. Game developers could always come up with more types and more designs of serious games that could be implemented on our platform. The ability to add more types and more designs of serious games could increase relevancy to our application and address more users and developers. So it is a never stopping platform. The planned actor is a player. There will be an NPC (Non-Played Character) as a mascot to make users feel familiar with the game. It is there for teaching rules of games, explaining interfaces, objects, and creating a primary yet friendly relationship. Rewarding system of our game is connected to this NPC. After finishing tasks there will be a reward for our players to decorate the game mascot. This feature encourages players to play the game and decreases the possibility of boredom. Our game will contain four games that address different types of concepts using different types of learning methods. Obtained scores will be collected as data and create solutions for detected problems. Moreover, there will be a time limit for accessing the game. After reaching this limit, for daily, the player cannot access the game. This feature is important for averting game addiction.
 
 
 
@@ -83,15 +82,18 @@ There are no external requirements for communication interfaces.
 
 **<u> Brief Description: </u>**
 
-The use case diagram of the main menu is shown in Figure 1. The player can use the “Select Game Mode”, “Settings Menu”, “Login”, “Register” functions in the main menu. As a player opens the game, he/she will encounter with the main menu. If the player is not registered already, the player has to register first. If the player has an existing account, the player should login to access the game. After access to the game, the player can use select game mode function to select a preferred game mode to play. Game settings can be changed by using the “Settings Menu” button.
+The use case diagram of the main menu is shown in Figure 1. The player can use the “Select Game Mode”, “Settings Menu”, “Wardrobe” functions in the main menu. As a player opens the game, he/she will encounter with the main menu. If the player opens the game for the first time, the player has to give basic information first. If the player has existing information, the player can access the game. After access to the game, the player can use select game mode function to select a preferred game mode to play. Game settings can be changed by using the “Settings Menu” button. The player can adjust the look of the mascot using the “Wardrobe” button.
+
 
 
 **<u> Initial Step by Step Description: </u>**
-1. The player must start the system with a login. If the player is not registered already, the player must be registered for access to the game.
+1. Player can start the system. If there is no initial information about the player, the player must enter initial information.
 
 2. If the player selects, select game mode button player can select which game mode he/she wants to play.
 
-3. f the player selects the settings menu button player is directed to the settings menu.
+3. If the player selects the settings menu button player is directed to the settings menu.
+
+4. Player can select the wardrobe button to design the mascot.
 
 ### 3.2.2 Settings Menu Use Case
 
@@ -153,7 +155,7 @@ The application created by using the Unity game engine. The versions of the Unit
 The project does not require any additional technological devices rather than smartphones or tablets. That improves the portability of the project. The project developed using Unity 3D. The Unity 3D works on various platforms. Therefore, it provides advantages for portability to various platforms.
 
 ### 3.4.2 Performance
-Games can not be playable unless the player logins correctly.
+Games can not be playable unless the player enters initial information.
 
 ### 3.4.3 Usability
 The project does not include complex hardware components. Thus, the installation and configuration of the project are fundamental as long as the required system requirements (mentioned in the documentation) are satisfied.
