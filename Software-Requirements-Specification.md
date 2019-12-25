@@ -106,7 +106,7 @@ The use case diagram of the main menu is shown in Figure 1. The player can use t
 * Discard Changed Settings
 
 **<u> Diagram: </u>**
-![Settings Menu](https://user-images.githubusercontent.com/47613498/69435745-34f1df00-0d51-11ea-9841-cf42935fcfab.png)
+![Settings Menu](https://user-images.githubusercontent.com/47613498/71449548-9f86a800-275f-11ea-93f3-ac27cb657c5b.png)
 
                                        Figure 2.Settings Menu Use Case Diagram
 
