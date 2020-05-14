@@ -85,9 +85,9 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 1.     The player must indicate that he/she is suitable for the application.
 2.     The player must have initial information.
 3.     The player can choose the routine game mode to play.
-4.     The player can choose challenge game mode to play.
+4.     The player can choose select game mode to play.
 5.     The player can go to the options menu.
-6.     The player can clothe the mascot with arcane dust(currency of the game).
+6.     The player can clothe the mascot with gold(currency of the game).
 7.     The player can exit from the application.
 
 **Exception:** None.
@@ -96,7 +96,7 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 
 **Priority:** High
 ### 2.2.2 Options Menu 
-**Summary:** Player can adjust audio settings of the game and change language.
+**Summary:** Player can adjust audio settings of the game.
 
 **Actor:** Player
 
@@ -105,13 +105,12 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 **Basic Sequence:**
 1.     The player can adjust the music volume.
 2.     The player can adjust the master volume.
-3.     The player can change language from a list.
-4.     The player can apply changes.
-5.     The player can discard changes.
+3.     The player can apply changes.
+
 
 **Exception:** None
 
-**Post Conditions:**  Any applied changes are saved. To change the language player must restart the application.
+**Post Conditions:**  Any applied changes are saved.
 
 **Priority:** Medium
 
@@ -140,7 +139,7 @@ Scrum Board includes four sprints. In every sprint, we have a set of tasks. We h
 
 **Priority:** High
 
-### 2.2.4 Challenge Mode
+### 2.2.4 Select Game Mode
 
 **Summary:** The actor is player. The player can choose any game to play to improve routine game mode.  The player can pause the game by opening the options menu. The player can exit from the application.
 
