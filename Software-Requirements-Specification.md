@@ -175,7 +175,7 @@ using the “Wardrobe” button.
 * Apply Changed Settings
 
 **<u> Diagram: </u>**
-![Settings Menu](https://user-images.githubusercontent.com/47613498/69435745-34f1df00-0d51-11ea-9841-cf42935fcfab.png)
+![Settings Menu](https://user-images.githubusercontent.com/47613498/81971666-1eef1800-962a-11ea-8072-298a30b14e0c.png)
 
                                        Figure 2.Settings Menu Use Case Diagram
 
