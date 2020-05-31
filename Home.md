@@ -10,3 +10,4 @@
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Requirements-Specification)
 * [Project Web Page](https://alikaangoksu.wixsite.com/mindgarden)
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/Project_Poster2020_MRS.pptx)
