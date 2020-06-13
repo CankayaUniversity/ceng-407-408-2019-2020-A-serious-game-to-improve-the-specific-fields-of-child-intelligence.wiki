@@ -11,3 +11,4 @@
 * [Project Web Page](https://alikaangoksu.wixsite.com/mindgarden)
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Software-Design-Document)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/blob/master/Project_Poster.pptx)
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Test-Plan)
