@@ -14,4 +14,4 @@
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-serious-game-to-improve-the-specific-fields-of-child-intelligence/wiki/Test-Plan)
 ## Demo 
 * [Demo Video](https://www.youtube.com/watch?v=NOuvORb4Glw)
-* [Game Apk](https://drive.google.com/file/d/1bhTGRu81dH7vmDPZMdl3-i3ijAUieKsl/view?usp=sharing)
+* [Game Apk](https://drive.google.com/uc?id=1bhTGRu81dH7vmDPZMdl3-i3ijAUieKsl&export=download)
